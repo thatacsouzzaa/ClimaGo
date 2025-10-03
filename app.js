@@ -22,7 +22,7 @@ document.addEventListener('DOMContentLoaded', () => {
         // Mostra feedback de carregamento
         showLoadingState();
 
-        const url = `http://api.weatherstack.com/current?access_key=${apiKey}&query=${encodeURIComponent(location)}`;
+        const url = `https://api.weatherstack.com/current?access_key=${apiKey}&query=${encodeURIComponent(location )}`;
 
         try {
             const response = await fetch(url);
