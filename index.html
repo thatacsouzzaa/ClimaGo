@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Clima Go</title>
+    <link rel="stylesheet" href="estilo.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/weather-icons/2.0.12/css/weather-icons.min.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <div class="cloud cloud1"></div>
+    <div class="cloud cloud2"></div>
+    <div class="cloud cloud3"></div>
+    <div class="cloud cloud4"></div>
+    <div class="cloud cloud5"></div>
+    <div class="cloud cloud6"></div>
+
+    <div class="stars"></div>
+    <div class="twinkling"></div>
+
+    <header>
+        <h1>Clima Go</h1>
+        <p class="subtitle">Descubra o clima em qualquer lugar do mundo</p>
+    </header>
+
+    <main>
+        <div class="card_clima">
+            <div class="container_pesquisa">
+                <input type="text" id="input_local" placeholder="Digite uma cidade...">
+                <button id="button-buscar">
+                    <span>🔍</span>
+                    Buscar
+                </button>
+            </div>
+
+            <div id="info_clima">
+                <h2 id="nome_local">Buscando...</h2>
+                <div class="weather-icon-container">
+                    <i id="icone_clima" class="wi" aria-hidden="true"></i>
+                </div>
+                <p id="temperatura">--°C</p>
+                <p id="descricao">Carregando...</p>
+                
+                <div class="weather-details">
+                    <div class="detail-item">
+                        <span class="detail-label">Sensação térmica</span>
+                        <span id="sensacao">--°C</span>
+                    </div>
+                    <div class="detail-item">
+                        <span class="detail-label">Umidade</span>
+                        <span id="humidade">--%</span>
+                    </div>
+                    <div class="detail-item">
+                        <span class="detail-label">Vento</span>
+                        <span id="vento">-- km/h</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <script src="app.js"></script>
+</body>
+</html>
